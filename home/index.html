@@ -4,14 +4,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Yangwoo Lee's Homepage. SNU CEE MA&BA. Welcome to my homepage:)">
-  <meta name="keywords" content="Yangwoo Lee's Homepage. SNU CEE MA&BA. Welcome to my homepage:)">
-  <meta name="author" content="elemis">
+  <meta name="description" content="Yangwoo Lee, Ph.D. candidate at Princeton University. Research on low-carbon cementitious materials, molecular simulation, and alkali-activated binders.">
+  <meta name="author" content="Yangwoo Lee">
   <title>Yangwoo Lee's Homepage</title>
   <link rel="shortcut icon" href="./assets/img/favicon-color32.png">
   <link rel="stylesheet" href="./assets/css/plugins.css">
   <link rel="stylesheet" href="./assets/css/style.css">
   <link rel="stylesheet" href="./assets/css/colors/sky.css">
+  <style>
+    section[id] {
+      scroll-margin-top: 75px;
+    }
+
+    :is(#about, #research, #publications, #contact) a {
+      color: #236382;
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+
+    :is(#about, #research, #publications, #contact) a:is(:hover, :focus-visible) {
+      color: #16435c;
+    }
+  </style>
 </head>
 
 <body>
@@ -35,6 +49,8 @@
                 <ul class="navbar-nav">
                   <li class="nav-item"><a class="nav-link scroll active" href="#home">Home</a></li>
                   <li class="nav-item"><a class="nav-link scroll" href="#about">About</a></li>
+                  <li class="nav-item"><a class="nav-link scroll" href="#research">Research</a></li>
+                  <li class="nav-item"><a class="nav-link scroll" href="#publications">Publications</a></li>
                   <li class="nav-item"><a class="nav-link scroll" href="#projects">Projects</a></li>
                   <li class="nav-item"><a class="nav-link scroll" href="#contact">Contact</a></li>
                   <li class="nav-item"><a class="nav-link" href="https://yangwoo-lee.github.io/">Blog</a></li>
@@ -58,7 +74,7 @@
                   <!-- /.social -->
                 </li>
                 <li class="nav-item d-lg-none">
-                  <button class="hamburger offcanvas-nav-btn"><span></span></button>
+                  <button class="hamburger offcanvas-nav-btn" aria-label="Open navigation"><span></span></button>
                 </li>
               </ul>
               <!-- /.navbar-nav -->
@@ -77,10 +93,10 @@
         <div class="row gy-10 gy-md-13 gy-lg-0 align-items-center">
           <div class="col-md-8 col-lg-5 d-flex position-relative mx-auto" data-cues="slideInDown" data-group="header">
             <!-- /.swiper-container -->
-            <div class="col-lg-12 offset-lg-1">
+            <div class="col-lg-12 offset-lg-1 mw-100">
               <div class="swiper-container dots-over" data-margin="5" data-nav="true" data-dots="true" data-autoplay="true">
                 <div class="swiper">
-                  <div class="swiper-wrapper" style="width: 330px !important;">
+                  <div class="swiper-wrapper" style="width: min(330px, 100%) !important;">
                     <div class="swiper-slide">
                       <div class="img-mask mask-1"><img src="./assets/img/personal/cardsize1.jpg" srcset="./assets/img/personal/cardsize1@2x.jpg 2x" class="rounded" alt="" /></div>
                     </div>
@@ -102,29 +118,13 @@
                 <!--/.swiper -->
               </div>
             </div>
-            <!-- need to set srcset to 2x -->
-            <div class="card shadow-lg position-absolute" style="bottom: 10%; right: 2%;">
-              <div class="card-body py-4 px-5">
-                <div class="d-flex flex-row align-items-center">
-                  <div>
-                    <img src="./assets/img/icons/lineal/check.svg" class="svg-inject icon-svg icon-svg-sm text-primary mx-auto me-3" alt="" />
-                  </div>
-                  <div>
-                    <h3 class="mb-0 text-nowrap">2023 Fulbright</h3>
-                    <p class="fs-14 lh-sm mb-0 text-nowrap">Alternate Candidate</p>
-                  </div>
-                </div>
-              </div>
-              <!--/.card-body -->
-            </div>
-            <!--/.card -->
           </div>
           <!--/column -->
           <div class="col-lg-6 offset-lg-1 col-xxl-5 text-center text-lg-start" data-cues="slideInDown" data-group="page-title" data-delay="600">
             <h1 class="display-1 mb-5">Hi, I'm <br> Yangwoo Lee.</h1>
             <p class="lead fs-25 lh-sm mb-7 px-md-10 px-lg-0">Construction Material Engineer,<br> Interested in learning something new,<br> Check out my projects!</p>
-            <div class="d-flex justify-content-center justify-content-lg-start" data-cues="slideInDown" data-group="page-title-buttons" data-delay="900">
-              <span><a href="./assets/img/pdf/CV_Yangwoo_Lee_hompage.pdf" class="btn btn-lg btn-primary rounded-pill me-2">Download CV</a></span>
+            <div class="d-flex flex-wrap gap-2 justify-content-center justify-content-lg-start" data-cues="slideInDown" data-group="page-title-buttons" data-delay="900">
+              <span><a href="./assets/img/pdf/Yangwoo_Lee_CV_20260428.pdf" download class="btn btn-lg btn-primary rounded-pill">Download CV</a></span>
               <span><a href="#projects" class="btn btn-lg btn-outline-primary rounded-pill scroll">See projects!</a></span>
             </div>
           </div>
@@ -134,247 +134,180 @@
       </div>
       <!-- /.container -->
     </section>
-    <!-- /Education section -->
     <section id="about" class="wrapper bg-light wrapper-border">
-      <div class="container py-14 py-md-6">
-        <div class="row gx-lg-8 gx-xl-12 gy-6 mb-10">
-          <!--/column -->
-          <div class="col-lg-6">
-            <h2 class="display-4 mb-3">Education</h2>
-          </div>
-          <h6 class="gy-1" style="font-weight:700; font-size:90%">2021-present </h6>
-          <div class="gy-1 card card-border-start border-primary lift">
-            <div class="card-body row px-2 py-4">
-              <div class="col-sm-10">
-                <h6>Seoul National Univ. <br>
-                  <span style="font-weight:500; font-size:90%">M.S.,CEE(Advisor:<a href="https://sites.google.com/view/moonslab">Juhyuk Moon</a>)</span>
-                </h6>
-              </div>
-              <div class="col-sm-2 sm-text-end">
-                <p>Seoul, Korea<br>
-                  <b>GPA</b> 4.1/4.3
-                </p>
-              </div>
-              <div class="col">
-                <p class="mb-0"><b>Merits</b><br> Wooduk Scholarship, BrainKorea21 Four </p>
+      <div class="container py-14 py-md-8">
+        <h2 class="display-4 mb-5">Education</h2>
+        <div class="row gy-5">
+          <div class="col-12">
+            <div class="card card-border-start border-primary">
+              <div class="card-body p-5 p-md-6">
+                <h3 class="h4 mb-3">Princeton University</h3>
+                <ul class="list-unstyled mb-0">
+                  <li class="mb-3">
+                    <strong>Ph.D. in Civil and Environmental Engineering &amp; Materials Science</strong>
+                    <span class="d-block">2023–present · Advisor: <a href="https://white.princeton.edu/people/">Professor Claire E. White</a></span>
+                  </li>
+                  <li>
+                    <strong>M.A. in Civil and Environmental Engineering</strong>
+                    <span class="d-block">2023–2025</span>
+                  </li>
+                </ul>
               </div>
             </div>
           </div>
-          <h6 class="gy-3" style="font-weight:700; font-size:90%">2015-2021 </h6>
-          <div class="gy-1 card card-border-start border-primary lift">
-            <div class="card-body row px-2 py-4">
-              <div class="col-sm-10">
-                <h6>Seoul National Univ. <br>
-                  <span style="font-weight:500; font-size:90%">B.S.,<emph><i><b>cum laude</b></i></emph>,CEE(Advisor:<a href="https://systemreliability.wordpress.com/">Junho Song</a>)</span>
-                </h6>
-              </div>
-              <div class="col-sm-2 sm-text-end">
-                <p>Seoul, Korea<br>
-                  <b>GPA</b> 3.69/4.3
-                </p>
-              </div>
-              <div class="col">
-                <p class="mb-0"><b>Merits</b><br> Merit-based Scholarship, Alumni Association of Department of Civil Engineering SNU Scholarship </p>
+          <div class="col-12">
+            <div class="card card-border-start border-primary">
+              <div class="card-body p-5 p-md-6">
+                <h3 class="h4 mb-3">Seoul National University</h3>
+                <ul class="list-unstyled mb-0">
+                  <li class="mb-3">
+                    <strong>M.S. in Civil and Environmental Engineering</strong>
+                    <span class="d-block">2021–2023 · Advisor: <a href="https://sites.google.com/view/moonslab">Professor Juhyuk Moon</a></span>
+                  </li>
+                  <li>
+                    <strong>B.S. in Civil and Environmental Engineering, <em>cum laude</em></strong>
+                    <span class="d-block">2015–2021</span>
+                  </li>
+                </ul>
               </div>
             </div>
           </div>
         </div>
-        <!--/.row -->
       </div>
-      <!-- /.container -->
     </section>
-    <!-- /Research Interset section -->
+    <section id="research" class="wrapper bg-light" aria-labelledby="research-heading">
+      <div class="container py-14 py-md-8">
+        <h2 id="research-heading" class="display-4 mb-5">Current Research</h2>
+        <p class="lead mb-6">I am a Ph.D. candidate in Princeton University’s Sustainable Cements Group. My research spans early reactions in low-carbon binders, their behavior under geothermal conditions, and the effects of processing.</p>
+        <div class="row gy-5">
+          <div class="col-12">
+            <article class="card card-border-start border-primary bg-soft-primary">
+              <div class="card-body p-5 p-md-6">
+                <h3 class="h4 mb-2">Aluminosilicate dimerization in water</h3>
+                <p class="mb-0">I use molecular dynamics with machine-learned interatomic potentials to study how silicon and aluminum species first link in water as alkali-activated binders begin to form. I develop and test committor models based on graph neural networks to guide enhanced sampling, with the goal of estimating the reaction’s free-energy profile more reliably.</p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column p-5 p-md-6">
+                <h3 class="h4 mb-2">N-A-S-H gels for geothermal cements</h3>
+                <p>I combine reactive molecular dynamics and experimental characterization to study how high temperature and pressure affect the structure and stability of sodium aluminosilicate hydrate (N-A-S-H), a key binding phase in low-calcium alkali-activated materials.</p>
+                <a class="mt-auto align-self-start" href="https://ceramics.org/wp-content/uploads/2025/05/Book-of-Abstracts.pdf#page=18">Cements 2025 talk abstract on N-A-S-H (PDF)</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="card h-100">
+              <div class="card-body d-flex flex-column p-5 p-md-6">
+                <h3 class="h4 mb-2">Grinding aids for alkali-activated calcined clay</h3>
+                <p>I evaluate how grinding aids affect particle dispersion and the amount of water needed to mix one-part alkali-activated calcined clay pastes, which use a dry binder blend mixed with water.</p>
+                <a class="mt-auto align-self-start" href="https://ceramics.org/wp-content/uploads/2025/05/Book-of-Abstracts.pdf#page=60">Cements 2025 poster abstract on grinding aids (PDF)</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="publications" class="wrapper bg-soft-primary">
+      <div class="container py-14 py-md-8">
+        <h2 class="display-4 mb-5">Publications</h2>
+        <ul class="icon-list bullet-bg bullet-soft-blue">
+          <li class="mb-4">
+            <span aria-hidden="true"><i class="uil uil-plus"></i></span>
+            <a class="fw-bold" href="https://doi.org/10.1016/j.carbon.2025.120423">Quantifying the concentration and dispersion of carbon nanotube in cement nanocomposites via confocal Raman microspectroscopy</a><br>
+            Jiseul Park, <strong>Yangwoo Lee</strong>, Hee-Young Hwang, Sung-gul Hong, Chi-sun Poon, Juhyuk Moon<br>
+            <em>Carbon</em> 242, 120423 (2025)
+          </li>
+          <li class="mb-4">
+            <span aria-hidden="true"><i class="uil uil-plus"></i></span>
+            <a class="fw-bold" href="https://doi.org/10.1617/s11527-024-02476-x">Enhanced hydration reaction of synthesized C<sub>4</sub>A<sub>0.81</sub>F<sub>1.19</sub> with the use of different grinding agents</a><br>
+            Hyunuk Kang, <strong>Yangwoo Lee</strong>, Sungjin Jung, Juhyuk Moon<br>
+            <em>Materials and Structures</em> 57, 200 (2024)
+          </li>
+          <li class="mb-4">
+            <span aria-hidden="true"><i class="uil uil-plus"></i></span>
+            <a class="fw-bold" href="https://doi.org/10.1016/j.cemconcomp.2023.105326">Mechanochemical effect of alkanolamines on the C<sub>4</sub>AF: Crystal structure, hydration behavior, and strength enhancement</a><br>
+            Hyunuk Kang, Seohyun Kim, <strong>Yangwoo Lee</strong>, Sungjin Jung, Juhyuk Moon<br>
+            <em>Cement and Concrete Composites</em> 145, 105326 (2024)
+          </li>
+          <li class="mb-4">
+            <span aria-hidden="true"><i class="uil uil-plus"></i></span>
+            <a class="fw-bold" href="https://doi.org/10.1016/j.jobe.2023.105887">Importance of amorphous content, surface energy, and preferred orientation on the accurate quantification of cement minerals in clinkers</a><br>
+            Hyunuk Kang, <strong>Yangwoo Lee</strong>, Jihoon Lee, Juhyuk Moon<br>
+            <em>Journal of Building Engineering</em> 66, 105887 (2023)
+          </li>
+          <li class="mb-4">
+            <span aria-hidden="true"><i class="uil uil-plus"></i></span>
+            <a class="fw-bold" href="https://doi.org/10.1016/j.cemconres.2023.107102">Quantified analysis of 2D dispersion of carbon nanotubes in hardened cement composite using confocal Raman microspectroscopy</a><br>
+            Jiseul Park, Myungjun Jung, <strong>Yang-woo Lee</strong>, Hee-Young Hwang, Sung-gul Hong, Juhyuk Moon<br>
+            <em>Cement and Concrete Research</em> 166, 107102 (2023)
+          </li>
+          <li>
+            <span aria-hidden="true"><i class="uil uil-plus"></i></span>
+            <a class="fw-bold" href="https://doi.org/10.1186/s40069-022-00539-3">Fundamental Discrepancy of Chemical Reactivity of Tricalcium Oxy Silicate (alite), Dicalcium Silicate (Belite), and Their Polymorphs: A Density Functional Theory Study</a><br>
+            Seungchan Kim, <strong>Yangwoo Lee</strong>, J. Plank, Juhyuk Moon<br>
+            <em>International Journal of Concrete Structures and Materials</em> 16, 46 (2022)
+          </li>
+        </ul>
+        <h3 class="h4 mt-8 mb-4">Selected Presentations</h3>
+        <ul class="list-unstyled mb-0">
+          <li class="mb-3"><a class="fw-bold" href="https://ceramics.org/wp-content/uploads/2025/05/Book-of-Abstracts.pdf#page=18">Phase transformation of N-A-S-H gel under different enhanced geothermal system environments</a><br>Cements 2025 · Oral presentation</li>
+          <li class="mb-3"><a class="fw-bold" href="https://ceramics.org/wp-content/uploads/2025/05/Book-of-Abstracts.pdf#page=60">Evaluating the effectiveness of grinding aids and their water reducing capabilities for one-part alkali-activated calcined clay</a><br>Cements 2025 · Poster</li>
+          <li class="mb-3"><a class="fw-bold" href="https://www.asce.org/-/media/asce-images-and-files/communities/institutes-and-technical-groups/engineering-mechanics/documents/emi-program-2022.pdf#page=30">In Situ Raman Spectroscopy of Ye'elimite Clinker</a><br>Engineering Mechanics Institute Conference · 2022</li>
+          <li class="mb-3"><strong>Quantitative Evaluation of Lime Paste Using Raman Spectroscopy</strong><br>Korea Concrete Institute Spring Conference · 2022</li>
+          <li class="mb-3"><strong>Theoretical Investigation of the Energies, Structures, and Growth Properties of Artinite Surfaces</strong><br>Korea Concrete Institute Fall Conference · 2021</li>
+          <li><strong>Evaluation of Service Life of Reinforced Concrete Structure Exposed to Marine Environment through Probabilistic Method</strong><br>Korea Concrete Institute Spring Conference · 2021</li>
+        </ul>
+      </div>
+    </section>
     <section class="wrapper bg-light">
       <div class="container py-14 py-md-8">
-        <div class="col-lg-6">
-          <h2 class="display-4 mb-3">Research Interest</h2>
-        </div>
-        <div class="row text-center">
-          <!-- /column -->
-        </div>
-        <!-- /.row -->
-        <div class="row gy-6">
-          <div class="col-md-6 col-lg-4">
-            <a class="card shadow-lg lift h-70">
-              <div class="card-body card-border-start border-primary p-5 d-flex flex-row">
-                <div>
-                  <h4 class="mb-1">👨‍🔬Machine Learning</h4>
-                </div>
-              </div>
-            </a>
-          </div>
-          <!--/column -->
-          <div class="col-md-6 col-lg-4">
-            <a class="card shadow-lg lift h-70">
-              <div class="card-body card-border-start border-primary p-5 d-flex flex-row">
-                <div>
-                  <h4 class="mb-1">🔬Material Science</h4>
-                </div>
-              </div>
-            </a>
-          </div>
-          <!--/column -->
-          <div class="col-md-6 col-lg-4">
-            <a class="card shadow-lg lift h-70">
-              <div class="card-body card-border-start border-primary p-5 d-flex flex-row">
-                <div>
-                  <h4 class="mb-1">🏗️Construction Materials</h4>
-                </div>
-              </div>
-            </a>
-          </div>
-          <!--/column -->
-          <div class="col-md-6 col-lg-4">
-            <a class="card shadow-lg lift h-70">
-              <div class="card-body card-border-start border-primary p-5 d-flex flex-row">
-                <div>
-                  <h4 class="mb-1">⚛️Computational Mechanics</h4>
-                </div>
-              </div>
-            </a>
-          </div>
-          <!--/column -->
-          <div class="col-md-6 col-lg-4">
-            <a class="card shadow-lg lift h-70">
-              <div class="card-body card-border-start border-primary p-3 pl-5  d-flex flex-row">
-                <div>
-                  <h5 class="mb-1">📊 Data-driven Approach <br>&amp; Statistics</h5>
-                </div>
-              </div>
-            </a>
-          </div>
-          <!--/column -->
-          <div class="col-md-6 col-lg-4">
-            <a class="card shadow-lg lift h-70">
-              <div class="card-body card-border-start border-primary p-5 d-flex flex-row">
-                <div>
-                  <h4 class="mb-1">🌎Carbon Neutrality</h4>
-                </div>
-              </div>
-            </a>
-          </div>
-          <!--/column -->
-        </div>
-        <!--/.row -->
-      </div>
-      <!-- /.container -->
-    </section>
-    <!-- Research -->
-    <section class="wrapper bg-light">
-      <div class="container py-14 py-md-6">
-        <div class="row gx-lg-8 gx-xl-12 gy-6">
-          <!--/column -->
+        <div class="row gx-lg-8 gx-xl-12 gy-8">
           <div class="col-lg-6">
-            <h2 class="display-4 mb-3">Research Experience</h2>
+            <h2 class="display-4 mb-5">Research Experience</h2>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-4"><strong>Graduate Research Assistant, Princeton University</strong><br>Sustainable Cements Group · September 2023–present</li>
+              <li class="mb-4"><strong>Researcher, Seoul National University</strong><br>Carbon capture, utilization, and storage (CCUS) for construction materials · March–August 2023</li>
+              <li><strong>Researcher, Seoul National University</strong><br>Raman spectroscopy and multiscale analysis of cementitious composites · March 2021–February 2023</li>
+            </ul>
           </div>
-          <div class="card card-border-start border-primary lift">
-            <div class="card-body row px-2 py-4">
-              <div class="col-sm-9">
-                <h6>Researcher at Civil Environmental Engineering, College of Engineering <br>
-                  <span style="font-weight:500; font-size:90%">Mar. 2021 - Present</span>
-                </h6>
-              </div>
-              <div class="col-sm-3 sm-text-end">
-                <p>Seoul National University<br>Seoul, Korea</p>
-              </div>
-              <div class="col-sm-12 py-1">
-                <p class="mb-0"><b>•Development of Raman Spectroscopy Analysis Scheme</b><br> &ensp;-Managing Initial installation and maintenance of ramn spectroscopy system<br> &ensp;-Developing Raman spectroscopy analysis scheme for building materials using MATLAB<br>
-                </p>
-              </div>
-              <div class="col-sm-12 py-1">
-                <p class="mb-0"><b>•Development of multi-scale based technology for evaluating the internal dispersion of functional nanomaterials in cementitious composites</b><br> &ensp;-Participating in institute of Construction and Environmental Engineering at Seoul Nation University, Korea </p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <!--/.row -->
-      </div>
-      <!-- /.container -->
-    </section>
-    <!-- Teaching -->
-    <section class="wrapper bg-light">
-      <div class="container py-14 py-md-6">
-        <div class="row gx-lg-8 gx-xl-12 gy-6 mb-10">
-          <!--/column -->
           <div class="col-lg-6">
-            <h2 class="display-4 mb-3">Teaching Experience</h2>
-          </div>
-          <div class="card card-border-start border-primary lift">
-            <div class="card-body row px-2 py-4">
-              <div class="col-sm-9">
-                <h6>Teaching Assistant <br>
-                  <span style="font-weight:500; font-size:90%">2021-S</span>
-                </h6>
-              </div>
-              <div class="col-sm-3 sm-text-end">
-                <p>Seoul National University<br>Seoul, Korea</p>
-              </div>
-              <div class="col-sm-12 py-1">
-                <p class="mb-0"><b>•457.201 001: Mechanics of Materials and Lab.</b><br> &ensp;-Coordinating lab schedule and contents.<br> &ensp;-Help students understand the class by answering questions from class and attaching a commentary on the assignment<br> &ensp;-Make lab video to substitute face-to-face experiments when they are difficult due to COVID-19<br>
-                </p>
-              </div>
-            </div>
+            <h2 class="display-4 mb-5">Teaching Experience</h2>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-4"><strong>Teaching Assistant, Princeton University</strong><br>CEE 364 Materials in Civil Engineering · Spring 2026</li>
+              <li class="mb-4"><strong>Lecturer, Kyonggi University</strong><br>EA132 1024 Statics · Spring 2023</li>
+              <li><strong>Teaching Assistant, Seoul National University</strong><br>457.201 Mechanics of Materials and Laboratory · Spring 2021</li>
+            </ul>
           </div>
         </div>
-        <!--/.row -->
       </div>
-      <!-- /.container -->
     </section>
-    <!-- /Skills section -->
     <section class="wrapper bg-light wrapper-border">
-      <div class="container py-14 py-md-6">
-        <div class="row gx-lg-8 gx-xl-12 gy-6 mb-10">
-          <!--/column -->
-          <div class="col-lg-6">
-            <h2 class="display-4 mb-3">Skills</h2>
+      <div class="container py-14 py-md-8">
+        <h2 class="display-4 mb-5">Methods and Tools</h2>
+        <div class="row gy-5">
+          <div class="col-md-4">
+            <h3 class="h4 mb-2">Simulation</h3>
+            <p class="mb-0">Density functional theory, molecular dynamics, enhanced sampling, and machine-learned interatomic potentials</p>
           </div>
-          <div class="row gx-lg-8 gx-xl-12 gy-6 text-center">
-            <div class="col-md-6 col-lg-4 card shadow-lg card-border-top border-primary">
-              <div class="card-body">
-                <img src="./assets/img/icons/lineal/geolocalization.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" />
-                <h4>Language</h4>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">English</span> TOEFL: 102/120</span>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">English</span> GRE: Verbal/Quant/Writing: 157/170/3.0</span>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">Korean</span> Native</span>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4 card shadow-lg card-border-top border-primary">
-              <div class="card-body">
-                <img src="./assets/img/icons/lineal/show.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" />
-                <h4>Tool</h4>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">Raman Spectroscopy</span>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">CT</span>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">XRD</span>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">TGA</span>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">DFT</span>
-              </div>
-            </div>
-            <div class="col-md-6 col-lg-4 card shadow-lg card-border-top border-primary">
-              <div class="card-body">
-                <img src="./assets/img/icons/lineal/computer.svg" class="svg-inject icon-svg icon-svg-sm text-primary" alt="" />
-                <h4>Programming</h4>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">Linux</span>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">Python</span>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">R</span>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">MATLAB</span>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">Go</span>
-                <span class="badge bg-blue rounded-pill" style="font-size:80%">Latex</span>
-              </div>
-            </div>
+          <div class="col-md-4">
+            <h3 class="h4 mb-2">Characterization</h3>
+            <p class="mb-0">Raman spectroscopy, X-ray diffraction, pair distribution function analysis, and thermogravimetric analysis</p>
           </div>
-          <!--/.row -->
+          <div class="col-md-4">
+            <h3 class="h4 mb-2">Scientific Computing</h3>
+            <p class="mb-0">Python, MATLAB, VASP, LAMMPS, PLUMED, and DeePMD-kit</p>
+          </div>
         </div>
-        <!--/.row -->
       </div>
-      <!-- /.container -->
     </section>
     <!-- /Projects section -->
     <section id="projects" class="wrapper bg-light">
       <div class="container py-14 pt-md-18 pb-md-16">
         <div class="row align-items-center mb-10">
           <div class="col-md-8 col-lg-9 col-xl-8 col-xxl-7 pe-xl-20">
-            <h2 class="display-4 mb-3">Latest Projects</h2>
-            <p class="lead fs-20 mb-0">Check out some of my latest projects with creative ideas.</p>
+            <h2 class="display-4 mb-3">Earlier Projects</h2>
           </div>
           <!--/column -->
           <div class="col-md-4 col-lg-3 ms-md-auto text-md-end mt-5 mt-md-0">
@@ -388,7 +321,7 @@
             <div class="row">
               <div class="col-lg-4 pb-12 align-self-center">
                 <div class="post-category mb-3 text-violet">Machine Learning</div>
-                <h3 class="h1 post-title mb-3">Image Classfication with CNN</h3>
+                <h3 class="h1 post-title mb-3">Image Classification with CNN</h3>
                 <p>Sonication Determination with CNN</p>
                 <a href="https://yangwoo-lee.github.io/project/Project(CNN)/" class="more hover link-violet">See Project</a>
               </div>
@@ -482,79 +415,6 @@
         </div>
         <!-- /.row -->
       </div>
-      <!--/.PUBLICATION AND CONFERENCES -->
-      <section data-group="page-about" data-delay="400">
-        <div class="wrapper bg-soft-primary angled upper-start">
-          <div class="container py-6 py-md-12 mt-sm-3 mt-md-6 mt-xl-9">
-            <div class="py-6 mt-9 mt-md-2 mb-12">
-              <ul class="nav nav-tabs nav-pills">
-                <li class="nav-item">
-                  <a class="nav-link active" data-bs-toggle="tab" href="#researchTab1-1">
-                    <i class="uil uil-pen pe-2"></i>
-                    <span>Publication List</span>
-                  </a>
-                </li>
-              </ul>
-              <!-- /.nav-tabs -->
-              <div class="tab-content">
-                <div class="tab-pane fade show active" id="researchTab1-1">
-                  <ul class="icon-list bullet-bg bullet-soft-blue">
-                    <li><span><i class="uil uil-plus"></i></span><a href="https://ijcsm.springeropen.com/articles/10.1186/s40069-022-00539-3" style=" font-weight: bold;">Fundamental discrepancy of chemical reactivity of tricalcium oxy silicate(alite), dicalcium silicate (belite), and their polymorphs: A density functional theory study<br></a> Seungchan Kim,<u>Yangwoo Lee</u>, J. Plank, Juhyuk Moon.<br>
-                      <em>International Journal of Concrete Structures and Materials</em> <b>2022</b>, 16(1), 1-7
-                    </li>
-                    <li><span><i class="uil uil-plus"></i></span><b>Importance of amorphous content, surface energy, and preferred orientation on the accurate quantification of cement minerals in clinkers<br></b> Hyunuk Kang, <u>Yangwoo Lee</u>, Jihoon Lee, Juhyuk Moon<br> submittied to<em><b>Advanced Powder Technology.</b></em></li>
-                    <li><span><i class="uil uil-plus"></i></span><b>Quantification of Dispersion of Carbon Nanotubes in Hardened Cement Composite using Confocal Raman Microspectroscopy<br></b> Jiseul Park, Myungjun Jung,<u>Yangwoo Lee</u>, Hee-Young Hwang, Sung-gul Hong,Juhyuk Moon<br> submittied to <em><b>Concrete and Cement Research.</b></em></li>
-                    <li><span><i class="uil uil-plus"></i></span><b>In-Situ Raman Spectroscopy of Ye’elimite: Spatially Resolved Deconvolution of Early Hydration of Ye’elimite.<br></b>
-                      <u>Yangwoo Lee</u>, Hee-jeong Kim, Juhyuk Moon<br>
-                      <em>Manuscript in preparation.</em>
-                    <li><span><i class="uil uil-plus"></i></span><b>Investigation of the mineralogical properties of C4AFs with the addition of ethanolamines<br></b> Hyunuk Kang, Sungjin Jung,<u>Yangwoo Lee</u>, Juhyuk Moon<br>
-                      <em>Manuscript in preparation.</em>
-                  </ul>
-                </div>
-                <!--/.tab-pane -->
-              </div>
-              <!-- /.tab-content -->
-            </div>
-            <div class="py-6 mt-9 mt-md-2 mb-12">
-              <ul class="nav nav-tabs nav-pills">
-                <li class="nav-item">
-                  <a class="nav-link active" data-bs-toggle="tab" href="#researchTab1-1">
-                    <i class="uil uil-volume pe-2"></i>
-                    <span>Conference List</span>
-                  </a>
-                </li>
-              </ul>
-              <!-- /.nav-tabs -->
-              <div class="tab-content">
-                <div class="tab-pane fade show active" id="researchTab1-1">
-                  <ul class="icon-list bullet-bg bullet-soft-blue">
-                    <li><span><i class="uil uil-plus"></i></span><b>In-Situ Raman Spectroscopy of Ye’elimite: Spatially Resolved Deconvolution of Early Hydration of Ye’elimite.<br></b>
-                      <u>Yangwoo Lee</u>, Hee-jeong Kim, Juhyuk Moon<br>
-                      <em> Engineering of Mechanics Institute</em>,Baltimore, MD <b>May-June, 2022</b>
-                    </li>
-                    <li><span><i class="uil uil-plus"></i></span><b>Quantitative Evaluation of Lime Paste Using Raman Spectroscopy<br></b>
-                      <u>Yangwoo Lee</u>, Juhyuk Moon<br>
-                      <em>2022 Spring Korea Concrete Institute Conference</em>,Jeju, Korea<b> May, 2022</b>
-                    </li>
-                    <li><span><i class="uil uil-plus"></i></span><b>Theoretical Investigation of the Energies, Structures, and Growth Properties of Artinite Surfaces<br></b>
-                      <u>Yangwoo Lee</u>, Juhyuk Moon<br>
-                      <em>2021 Fall Korea Concrete Institute Conference</em>,Gyeongju, Korea<b> Nov, 2021</b>
-                    </li>
-                    <li><span><i class="uil uil-plus"></i></span><b>Evaluation of Service Life of Reinforced Concrete Structure Exposed to Marine Environment through Probabilistic Method<br></b>
-                      <u>Yangwoo Lee</u>, Juhyuk Moon<br>
-                      <em>2021 Spring Korea Concrete Institute Conference</em>,Yeosu, Korea<b> May, 2021</b>
-                    </li>
-                  </ul>
-                </div>
-                <!--/.tab-pane -->
-              </div>
-              <!-- /.tab-content -->
-            </div>
-          </div>
-          <!-- /.container -->
-        </div>
-        <!-- /.wrapper -->
-      </section>
       <!-- Extra-Curricular Activities -->
       <section class="wrapper bg-light">
         <div class="container py-14 py-md-6">
@@ -749,16 +609,7 @@
               </div>
               <div>
                 <h5 class="mb-0">Office</h5>
-                <address>35-506, 1, Gwanak-ro, Gwanak-gu, Seoul,<br> 08826, Republic of Korea</address>
-              </div>
-            </div>
-            <div class="d-flex flex-row">
-              <div>
-                <img src="./assets/img/icons/solid/rotary.svg" class="svg-inject icon-svg icon-svg-xs solid-duo text-grape-fuchsia mt-1 me-4" style="width: 1.5rem; height: 1.5rem;" alt="" />
-              </div>
-              <div>
-                <h5 class="mb-0">Phone</h5>
-                <p>Office: +82 02.880.7366</p>
+                <address>Sustainable Cements Group<br>Research Commons, Garden Level, Andlinger Center<br>Princeton University, Princeton, NJ</address>
               </div>
             </div>
             <div class="d-flex flex-row">
@@ -767,7 +618,7 @@
               </div>
               <div>
                 <h5 class="mb-0">E-mail</h5>
-                <p class="mb-0"><a href="mailto:dhkddid123@snu.ac.kr" class="link-body">dhkddid123@snu.ac.kr</a></p>
+                <p class="mb-0"><a href="mailto:yangwoolee@princeton.edu" class="link-body">yangwoolee@princeton.edu</a></p>
               </div>
             </div>
           </div>
@@ -783,7 +634,7 @@
     <div class="container pt-14 pt-md-18 pb-7">
       <!--/.card -->
       <div class="d-md-flex align-items-center justify-content-between">
-        <p class="mb-2 mb-lg-0">© 2022 Yangwoo Lee. Hope you have a good day:)</p>
+        <p class="mb-2 mb-lg-0">© 2026 Yangwoo Lee. Hope you have a good day:)</p>
         <nav class="nav social social-muted mb-0 text-md-end">
           <a href="https://www.linkedin.com/in/yangwoo-lee-03844124a/"><i class="uil uil-linkedin"></i></a>
           <a href="https://github.com/Yangwoo-Lee?tab=repositories"><i class="uil uil-github"></i></a>
@@ -799,7 +650,7 @@
     </svg>
   </div>
   <script src="./assets/js/plugins.js"></script>
-  <script src="./assets/js/theme.js"></script>
+  <script src="./assets/js/theme.js?v=20261201"></script>
 </body>
 
 </html>

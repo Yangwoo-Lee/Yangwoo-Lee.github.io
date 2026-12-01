@@ -102,7 +102,7 @@ var theme = {
     const navOffCanvasBtn = document.querySelectorAll(".offcanvas-nav-btn");
     const navOffCanvas = document.querySelector('.navbar:not(.navbar-clone) .offcanvas-nav');
     const bsOffCanvas = new bootstrap.Offcanvas(navOffCanvas, {scroll: true});
-    const scrollLink = document.querySelectorAll('.onepage .navbar li a.scroll');
+    const scrollLink = document.querySelectorAll('.navbar li a.scroll');
     const searchOffcanvas = document.getElementById('offcanvas-search');
     navOffCanvasBtn.forEach(e => {
       e.addEventListener('click', event => {
@@ -210,7 +210,7 @@ var theme = {
     window.onscroll = () => {
       section.forEach(sec => {
         let top = window.scrollY; //returns the number of pixels that the document is currently scrolled vertically.
-        let offset = sec.offsetTop - 0; //returns the distance of the outer border of the current element relative to the inner border of the top of the offsetParent, the closest positioned ancestor element
+        let offset = sec.offsetTop - parseFloat(getComputedStyle(sec).scrollMarginTop);
         let height = sec.offsetHeight; //returns the height of an element, including vertical padding and borders, as an integer
         let id = sec.getAttribute('id'); //gets the value of an attribute of an element
         if (top >= offset && top < offset + height) {
@@ -237,10 +237,9 @@ var theme = {
       e.preventDefault();
       this.blur();
       const href = this.getAttribute("href");
-      const offsetTop = document.querySelector(href).offsetTop;
-      scroll({
-        top: offsetTop,
-        behavior: "smooth"
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      document.querySelector(href).scrollIntoView({
+        behavior: reduceMotion ? "auto" : "smooth"
       });
     }
   },
