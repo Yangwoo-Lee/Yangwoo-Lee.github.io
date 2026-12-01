@@ -25,6 +25,18 @@
     :is(#about, #research, #publications, #contact) a:is(:hover, :focus-visible) {
       color: #16435c;
     }
+
+    #projects .project-media {
+      width: min(100%, 22rem);
+      margin-inline: auto;
+    }
+
+    #projects .project-media img {
+      display: block;
+      width: 100%;
+      height: clamp(6rem, 16vw, 10rem);
+      object-fit: contain;
+    }
   </style>
 </head>
 
@@ -307,8 +319,8 @@
     </section>
     <!-- /Projects section -->
     <section id="projects" class="wrapper bg-light">
-      <div class="container py-14 pt-md-18 pb-md-16">
-        <div class="row align-items-center mb-10">
+      <div class="container py-10 py-md-12">
+        <div class="row align-items-center mb-6">
           <div class="col-md-8 col-lg-9 col-xl-8 col-xxl-7 pe-xl-20">
             <h2 class="display-4 mb-3">Earlier Projects</h2>
           </div>
@@ -319,18 +331,18 @@
           <!--/column -->
         </div>
         <!--/.row -->
-        <div class="card bg-soft-violet mb-10">
-          <div class="card-body p-12 pb-0">
-            <div class="row">
-              <div class="col-lg-4 pb-12 align-self-center">
+        <div class="card bg-soft-violet mb-6">
+          <div class="card-body p-5 p-md-7">
+            <div class="row gy-5 align-items-center">
+              <div class="col-lg-5">
                 <div class="post-category mb-3 text-violet">Machine Learning</div>
-                <h3 class="h1 post-title mb-3">Image Classification with CNN</h3>
+                <h3 class="h3 post-title mb-2">Image Classification with CNN</h3>
                 <p>Sonication Determination with CNN</p>
                 <a href="https://yangwoo-lee.github.io/project/Project(CNN)/" class="more hover link-violet">See Project</a>
               </div>
               <!-- /column -->
-              <div class="col-lg-7 offset-lg-1 align-items-center">
-                <figure><img class="img-fluid" src="./assets/img/project/deeplearningstructure.png" srcset="./assets/img/project/deeplearningstructure@2x.png 2x" alt="" /></figure>
+              <div class="col-lg-6 offset-lg-1">
+                <div class="project-media"><img src="./assets/img/project/deeplearningstructure.png" srcset="./assets/img/project/deeplearningstructure@2x.png 2x" alt="" /></div>
               </div>
               <!-- /column -->
             </div>
@@ -339,18 +351,18 @@
           <!--/.card-body -->
         </div>
         <!--/.card -->
-        <div class="card bg-soft-blue mb-10">
-          <div class="card-body p-12">
-            <div class="row gy-10 align-items-center">
-              <div class="col-lg-4 order-lg-2 offset-lg-1">
+        <div class="card bg-soft-blue mb-6">
+          <div class="card-body p-5 p-md-7">
+            <div class="row gy-5 align-items-center">
+              <div class="col-lg-5 order-lg-2 offset-lg-1">
                 <div class="post-category mb-3 text-blue">Raman Imaging</div>
-                <h3 class="h1 post-title mb-3">Carbonation Quantification</h3>
+                <h3 class="h3 post-title mb-2">Carbonation Quantification</h3>
                 <p>Carbonation can be easily measured by Raman Imaging. It takes much shorter time to get result compared to other equipments even without destruction.</p>
                 <a href="https://yangwoo-lee.github.io/project/Project(Raman)/" class="more hover link-blue">See Project</a>
               </div>
               <!-- /column -->
-              <div class="col-lg-7">
-                <div class="swiper-container dots-over" data-margin="5" data-nav="true" data-dots="true" data-autoplay="true">
+              <div class="col-lg-6">
+                <div class="project-media swiper-container dots-over" data-margin="5" data-nav="true" data-dots="true" data-autoplay="true">
                   <div class="swiper">
                     <div class="swiper-wrapper">
                       <div class="swiper-slide"><img class="card-img-bottom" src="./assets/img/project/carbonationmodel.png" srcset="./assets/img/project/carbonationmodel.png 2x" alt="" /></div>
@@ -368,17 +380,17 @@
           <!--/.card-body -->
         </div>
         <!--/.card -->
-        <div class="row gx-md-8 gx-xl-10">
+        <div class="row gx-md-6 gx-xl-8 gy-6">
           <div class="col-lg-6">
-            <div class="card bg-soft-leaf mb-10">
-              <div class="card-body p-12 pb-0">
+            <div class="card bg-soft-leaf h-100">
+              <div class="card-body p-5 p-md-7 pb-0 pb-md-0">
                 <div class="post-category mb-3 text-leaf">Material Science</div>
-                <h3 class="h1 post-title mb-3">Density Functional Theory</h3>
+                <h3 class="h3 post-title mb-2">Density Functional Theory</h3>
                 <p>Density Functional Theory(DFT) allows us to predict every information of materials. Predicting of Crystal Growth was conducted.</p>
-                <a href="https://yangwoo-lee.github.io/project/Project(DFT)/" class="more hover link-leaf mb-8">See Project</a>
+                <a href="https://yangwoo-lee.github.io/project/Project(DFT)/" class="more hover link-leaf mb-4">See Project</a>
               </div>
               <!--/.card-body -->
-              <div class="swiper-container dots-over" data-margin="5" data-nav="true" data-dots="true" data-autoplay="true">
+              <div class="project-media swiper-container dots-over mb-5 mb-md-7" data-margin="5" data-nav="true" data-dots="true" data-autoplay="true">
                 <div class="swiper">
                   <div class="swiper-wrapper">
                     <div class="swiper-slide"><img class="card-img-bottom" src="./assets/img/project/unitcell.png" srcset="./assets/img/project/unitcell@2x.png 2x" alt="" /></div>
@@ -393,15 +405,15 @@
           </div>
           <!-- /column -->
           <div class="col-lg-6">
-            <div class="card bg-soft-pink">
-              <div class="card-body p-12 pb-0">
+            <div class="card bg-soft-pink h-100">
+              <div class="card-body p-5 p-md-7 pb-0 pb-md-0">
                 <div class="post-category mb-3 text-pink">Data Science</div>
-                <h3 class="h1 post-title mb-3">Evaluation of Service Life of Reinforced Concrete Structure with MCS</h3>
+                <h3 class="h3 post-title mb-2">Evaluation of Service Life of Reinforced Concrete Structure with MCS</h3>
                 <p>This study focused on evaluation of service life of reinforced concrete structure exposed to marine environment through probabilistic method. To calculated the time to steel corrosion, the rate of chloride transport was assumed by COV from other literature and mean value from in-situ data for Monte Carlo Simulation.</p>
-                <a href="https://yangwoo-lee.github.io/blog/Project(MCS)/" class="more hover link-pink mb-8">See Project</a>
+                <a href="https://yangwoo-lee.github.io/blog/Project(MCS)/" class="more hover link-pink mb-4">See Project</a>
               </div>
               <!--/.card-body -->
-              <div class="swiper-container dots-over" data-margin="5" data-nav="true" data-dots="true" data-autoplay="true">
+              <div class="project-media swiper-container dots-over mb-5 mb-md-7" data-margin="5" data-nav="true" data-dots="true" data-autoplay="true">
                 <div class="swiper">
                   <div class="swiper-wrapper">
                     <div class="swiper-slide"><img class="card-img-bottom" src="./assets/img/project/mechanism-corrosion.png" srcset="./assets/img/project/mechanism-corrosion.png" alt="mechanism-corrosion" /></div>
